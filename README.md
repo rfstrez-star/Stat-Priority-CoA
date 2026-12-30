@@ -1,4 +1,4 @@
-# CoA Stat Priority by Strez
+# <img src="images/icone.png" width="40" alt=""> CoA Stat Priority by Strez
 
 Addon World of Warcraft pour **Ascension – Conquest of Azeroth** (client 3.3.5a, Interface 30300).
 
@@ -17,7 +17,19 @@ Il détecte votre classe et votre spécialisation, explique **quelles stats priv
 - Bouton autour de la minimap : **clic gauche** panneau, **clic droit** résumé, **Maj + clic** objets meilleurs dans les sacs, **glisser** pour le déplacer.
 - Noms d'objets en français si [CoA Translate](https://github.com/rfstrez-star/CoA-Traduction-FR-By-Strez) est installé.
 
-![Gain en % dans l'infobulle d'un objet](images/infobulle.jpg)
+### Le gain dans l'infobulle
+
+Chaque objet est comparé à celui que vous portez. Un anneau est comparé à vos deux anneaux.
+
+![Gain en % et stats gagnées ou perdues dans l'infobulle d'un anneau](images/infobulle.jpg)
+
+### L'alerte d'objet meilleur
+
+![Alerte : un objet des sacs est meilleur que celui porté](images/alerte.jpg)
+
+### Le petit résumé
+
+![Résumé des priorités de la spécialisation](images/resume.jpg)
 
 ## Installation
 
@@ -47,6 +59,15 @@ Il détecte votre classe et votre spécialisation, explique **quelles stats priv
 - Les effets spéciaux, les bonus d'ensemble et la puissance JcE ne comptent pas dans le calcul. L'alerte ne propose donc un bijou ou une relique que si l'emplacement est vide.
 - Les plafonds affichés visent les boss de raid.
 - L'ordre des priorités vient de la communauté : [ascensionsidekick.com](https://ascensionsidekick.com), relevé de juillet 2026.
+
+## English
+
+**CoA Stat Priority by Strez** detects your class and spec on Ascension – Conquest of Azeroth (client 3.3.5a), explains which stats to favour, and shows how much better or worse each item is than the one you wear. The interface is in French only.
+
+- **Install:** download **[CoAStatPriority.zip](https://github.com/rfstrez-star/Stat-Priority-CoA/raw/main/CoAStatPriority.zip)** and extract it into `Interface\AddOns`. You must end up with `Interface\AddOns\CoAStatPriority\CoAStatPriority.toc`, then restart the game.
+- **Panel:** `/coastats panneau`, or left-click the minimap button.
+- **% gain** in item tooltips and in the loot window, plus an alert when an item in your bags is better. It compares the value of two items for your spec, not your total damage.
+- Stat weights are estimated from the community priority order ([ascensionsidekick.com](https://ascensionsidekick.com), July 2026), not simulated.
 
 ---
 
