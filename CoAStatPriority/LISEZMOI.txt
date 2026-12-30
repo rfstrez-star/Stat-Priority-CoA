@@ -1,0 +1,20 @@
+CoA Stat Priority by Strez - v0.6.2
+Addon pour Ascension - Conquest of Azeroth (client 3.3.5a)
+
+Installation : le dossier doit s'appeler exactement "CoAStatPriority" et se trouver ici :
+  ...\Interface\AddOns\CoAStatPriority\CoAStatPriority.toc
+Pas de sous-dossier en trop.
+Relancez le jeu, cochez "CoA Stat Priority by Strez" dans la liste des addons, puis tapez /coastats panneau.
+
+L'addon detecte votre classe et votre spe, affiche les stats a privilegier et compare les objets
+avec ceux que vous portez (infobulle, fenetre de butin, sacs).
+Le gain en % compare la valeur de deux pieces pour votre spe. Ce n'est pas un gain de degats.
+
+Bouton minimap : clic gauche = panneau, clic droit = resume, Maj + clic = objets meilleurs dans
+les sacs, glisser = deplacer.
+Commandes : /coastats, /coastats panneau, /coastats sacs, /coastats alerte, /coastats bulle,
+/coastats minicarte.
+
+Contact : addons.coa.strez@gmail.com
+Page de l'addon : https://github.com/rfstrez-star/Stat-Priority-CoA
+Nos autres addons CoA : https://github.com/rfstrez-star?tab=repositories
