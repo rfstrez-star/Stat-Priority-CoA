@@ -1,10 +1,10 @@
 ## Interface: 30300
-## Title: CoA Stat Priority by |cff35d0a5Strez|r |cffa0a0a0(MAJ du 30/12/2026)|r
+## Title: CoA Stat Priority by |cff35d0a5Strez|r |cffa0a0a0(MAJ du 01/01/2027)|r
 ## Notes: Stats à privilégier selon votre spé, gain en % sur les objets, dans le butin et dans les sacs. Commande : /coastats
 ## Notes-enUS: Stat priorities for your spec, with % gain on items, loot and bags (French interface). Command: /coastats
 ## Author: Strez
-## Version: 0.6.2
-## X-Date: 2026-12-30
+## Version: 0.6.3
+## X-Date: 2027-01-01
 ## X-Email: addons.coa.strez@gmail.com
 ## X-Website: https://github.com/rfstrez-star/Stat-Priority-CoA
 ## SavedVariables: CoAStatPriorityDB

@@ -181,11 +181,6 @@ local function HideFrom(list, first)
   end
 end
 
-local function ClassName(priority)
-  local fr = CoAFR and CoAFR.reglages and CoAFR.reglages.actif and CoAFR.langue == "frFR" and CoAFR.ClassesFr
-  return fr and fr[priority.class] or priority.class
-end
-
 local function Update()
   local info, priority = ns.GetActiveSpec()
   if not priority then
@@ -201,7 +196,7 @@ local function Update()
   end
 
   local kind = ns.GetKind(priority)
-  panel.title:SetText(ClassName(priority) .. " - " .. (info.Name or priority.name)
+  panel.title:SetText(ns.ClassFr(priority.class) .. " - " .. ns.SpecFr(info.Name or priority.name)
     .. GREY .. "  niveau " .. UnitLevel("player") .. "|r")
   panel.advice:SetText(ns.Advice[priority.class .. ":" .. priority.name] or "")
   local y = Put(panel.advice, MARGIN, 46, 8)

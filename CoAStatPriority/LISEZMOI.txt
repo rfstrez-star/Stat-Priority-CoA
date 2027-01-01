@@ -1,4 +1,4 @@
-CoA Stat Priority by Strez - v0.6.2
+CoA Stat Priority by Strez - v0.6.3
 Addon pour Ascension - Conquest of Azeroth (client 3.3.5a)
 
 Installation : le dossier doit s'appeler exactement "CoAStatPriority" et se trouver ici :

@@ -106,7 +106,7 @@ local function Refresh()
     title:SetText("Aucune spé active")
     body:SetText("Choisis une spécialisation pour voir ses priorités.")
   else
-    title:SetText((priority and priority.class or info.Class) .. " - " .. (info.Name or info.Spec))
+    title:SetText(ns.ClassFr(priority and priority.class or info.Class) .. " - " .. ns.SpecFr(info.Name or info.Spec))
     local lines = { "|cffffd100Stats principales (jeu) :|r " .. PrimaryText(info) }
     if priority then
       lines[#lines + 1] = "|cffffd100Priorité PvE (communauté) :|r"
